@@ -10,7 +10,8 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
-- Nothing. He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
+- "go" on 016 Lost boarding pass for 29 Dec 18:00 (setup conversation). Not approved yet. If approved, 005 moves to 12 Jan 18:00.
+- He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
 - He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
 
 ## Backup queue
@@ -63,5 +64,8 @@ Log every spend: date, what, credits left.
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.
 Second run at 10:57: this repo is attached and pushing works. All 14 Instagram backups are scheduled as in the table, and YouTube shows only 001 public. Scoreboard re-sent; no video made, as planned for 28 Dec. Scoreboard needs `pip install --break-system-packages cairocffi` in a fresh workspace.
-**29 Dec run:** claim credits, check Instagram Reels, then make the lost boarding pass video for 18:00. If Levi approves it, 005 moves to the first open slot (12 Jan). If he doesn't, 005 goes out, so hold the boarding pass video for a few days: both are about planes.
+**29 Dec run:** the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.
+- Still do: scoreboard, credit claim, Instagram Reels check.
+- Read "Waiting on Levi" for whether he has said go. If he hasn't, remind him in one line to reply in the setup conversation; without a go, 005 posts at 18:00 as scheduled.
+- If time allows, prepare the video for 30 Dec.
 One new video a day at 18:00 UK on both accounts, starting 29 Dec, each with a visibly different format. The backlog is big enough: on 28 Dec only send the scoreboard and prepare ideas for the first daily video. Compare formats as results come in.
