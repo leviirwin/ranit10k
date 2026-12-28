@@ -1,0 +1,39 @@
+"""Shared drawing, sound and render helpers."""
+import math,os,subprocess,sys,wave
+import numpy as np, cairocffi as C
+W,H,FPS=1080,1920,30
+BG=(.055,.065,.11);INK=(.96,.96,.93);DIM=(.62,.66,.76);YOU=(1,.78,.16);RED=(1,.36,.35);GRN=(.25,.85,.58);BLU=(.36,.55,.98);OFF=(.15,.17,.26)
+def ease(x): x=max(0,min(1,x)); return 1-(1-x)**3
+def mix(a,b,t): return tuple(p+(q-p)*t for p,q in zip(a,b))
+def text(c,s,y,size,col=INK,bold=True,x=W/2,al='c',a=1,fit=960):
+    c.select_font_face('Poppins' if bold else 'Inter',C.FONT_SLANT_NORMAL,C.FONT_WEIGHT_BOLD if bold else C.FONT_WEIGHT_NORMAL)
+    c.set_font_size(size);w=c.text_extents(s)[4]
+    if w>fit: c.set_font_size(size*fit/w);w=fit
+    c.move_to(x-(w/2 if al=='c' else w if al=='r' else 0),y);c.set_source_rgba(*col,a);c.show_text(s)
+def rr(c,x,y,w,h,q,col,a=1):
+    if w<=0 or h<=0:return
+    q=min(q,w/2,h/2);c.new_sub_path()
+    for cx,cy,s in((x+w-q,y+q,-.5),(x+w-q,y+h-q,0),(x+q,y+h-q,.5),(x+q,y+q,1)):c.arc(cx,cy,q,s*math.pi,(s+.5)*math.pi)
+    c.close_path();c.set_source_rgba(*col,a);c.fill()
+def dot(c,x,y,r,col,a=1): c.new_path();c.arc(x,y,r,0,7);c.set_source_rgba(*col,a);c.fill()
+def note(c,s): text(c,s,1530,34,DIM,False)
+def surface(draw,t):
+    s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);c.set_source_rgb(*BG);c.paint();draw(c,t);s.flush();return s
+def go(draw,total,hits,out,stills,beat=.5,bass=58):
+    """hits: list of (time, frequency, decay, volume)"""
+    if sys.argv[1:]==['stills']:
+        for i,t in enumerate(stills): surface(draw,t).write_to_png(f's{i}.png')
+        subprocess.run('ffmpeg -v error -y -i s%d.png -vf scale=360:-1,tile=4x1 -frames:v 1 sheet.png'.split(),check=True);return
+    SR=44100;a=np.zeros(int(total*SR)+SR*2)
+    def hit(t,f,d,v):
+        n=int(d*SR*4);x=np.arange(n)/SR;i=int(t*SR);z=np.sin(2*np.pi*f*x)*np.exp(-x/d)*v;m=min(n,len(a)-i)
+        if m>0:a[i:i+m]+=z[:m]
+    for b in np.arange(0,total,beat):hit(b,bass,.09,.35)
+    for b in np.arange(beat/2,total,beat):hit(b,2400,.012,.05)
+    for h in hits:hit(*h)
+    a=np.tanh(a[:int(total*SR)]);w=wave.open('a.wav','wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes((a*30000).astype('<i2').tobytes());w.close()
+    p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -i a.wav -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart -shortest tmp.mp4'.split(),stdin=subprocess.PIPE)
+    for i in range(int(total*FPS)):
+        s=surface(draw,i/FPS);p.stdin.write(np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,2::-1].tobytes())
+    p.stdin.close();assert p.wait()==0
+    os.replace('tmp.mp4',out)
