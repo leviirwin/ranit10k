@@ -10,28 +10,28 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
-- "go" on backups 006 to 015, sent 2026-12-28 in the setup conversation, which schedules them. Don't make more backups while these are waiting.
-- Already done: he typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
+- Nothing. He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
+- He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
 
 ## Backup queue
 Target: 7 approved backups, one in each of the next 7 daily slots. Refill when the queue drops to 4 or fewer. The times below are planned only until Approved says yes.
 
 | Video | vidIQ postId | Approved | Slot |
 |---|---|---|---|
-| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 29 Dec 18:00, both sent for scheduling |
-| 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | yes | 30 Dec 18:00, both sent for scheduling |
+| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 29 Dec 18:00, both scheduled (YouTube confirmed private until then) |
+| 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | yes | 30 Dec 18:00, both scheduled (YouTube confirmed private until then) |
 | 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | yes | 31 Dec 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:12 on 28 Dec |
 | 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | yes | 1 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:12 on 28 Dec |
-| 008 Phantom jam | ce070bc5-bfa6-4ed5-80b0-5da452691573 | not yet | 2 Jan 18:00 planned |
-| 006 Three doors | 980de8e6-e5fe-4106-b8ac-77167bfb8153 | not yet | 3 Jan 18:00 planned |
-| 007 Bus wait | c1ee1d24-5632-406a-bd7a-099bb04dbfa4 | not yet | 4 Jan 18:00 planned |
-| 011 Double bet | 85bf7da3-14f8-47b4-b1a7-b6801b2de168 | not yet | 5 Jan 18:00 planned |
-| 009 Hundred boxes | e704a432-c286-4c60-a767-f9db8f5ac97c | not yet | 6 Jan 18:00 planned |
-| 013 Secret spread | bd4d14b2-8d4e-4bca-a413-faba6aa4472e | not yet | 7 Jan 18:00 planned |
-| 010 Best team | 222cd823-0f62-457e-896d-c75368b90dcb | not yet | 8 Jan 18:00 planned |
-| 015 Six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | not yet | 9 Jan 18:00 planned |
-| 014 When to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | not yet | 10 Jan 18:00 planned |
-| 012 Random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | not yet | 11 Jan 18:00 planned |
+| 008 Phantom jam | ce070bc5-bfa6-4ed5-80b0-5da452691573 | yes | 2 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 006 Three doors | 980de8e6-e5fe-4106-b8ac-77167bfb8153 | yes | 3 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 007 Bus wait | c1ee1d24-5632-406a-bd7a-099bb04dbfa4 | yes | 4 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 011 Double bet | 85bf7da3-14f8-47b4-b1a7-b6801b2de168 | yes | 5 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 009 Hundred boxes | e704a432-c286-4c60-a767-f9db8f5ac97c | yes | 6 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 013 Secret spread | bd4d14b2-8d4e-4bca-a413-faba6aa4472e | yes | 7 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 010 Best team | 222cd823-0f62-457e-896d-c75368b90dcb | yes | 8 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 015 Six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | yes | 9 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 014 When to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | yes | 10 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+| 012 Random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | yes | 11 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
 
 ## Daily scoreboard (required every morning)
 Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (one row per posted video, in posting order), run `python3 tools/dashboard.py data dashboard.png`, look at it, send it. Leave a cell empty if it wasn't checked; never write 0 for unknown.
