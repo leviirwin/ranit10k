@@ -22,5 +22,10 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 | 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | not yet | 31 Dec 18:00 |
 | 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | not yet | 1 Jan 18:00 |
 
+## Daily scoreboard (required every morning)
+Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (one row per posted video, in posting order), run `python3 tools/dashboard.py data dashboard.png`, look at it, send it. Leave a cell empty if it wasn't checked; never write 0 for unknown.
+
+vidIQ credits: 120 left on 2026-12-28, 150 refill on 28 Jan. Daily claim opens 29 Dec. Free: vidiq_user_channels (YouTube followers and total views). 5 credits each: Instagram followers, Instagram Reels, YouTube per-video report.
+
 ## Next step
 One video a day at 18:00 UK on both accounts, starting 29 Dec. On 28 Dec, make up to 3 more backups to reach 7 and send them for approval. Vary the format (see IDEAS.md).
