@@ -41,7 +41,7 @@ Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (
 ## vidIQ credit plan (agreed with Levi, 28 Dec)
 95 credits left on 2026-12-28 at 10:06. Refills to 150 on 28 Jan about 00:12. Never spend so much that credits run out before then.
 
-1. Claim the free daily credits first (opens 29 Dec). Write the amount here: **not known yet**.
+1. Claim the free daily credits first (opens 29 Dec at 00:00 UTC; tried at 10:57 on 28 Dec, nothing added yet). Write the amount here: **not known yet**.
 2. Free every day: posting, scheduling, drafts, post status, vidiq_user_channels (YouTube followers and total views; can lag by hours, it said 0 when the video had 267).
 3. Paid, 5 credits each:
    - Instagram Reels (views, watch time): every other day, starting 29 Dec.
@@ -58,7 +58,10 @@ Log every spend: date, what, credits left.
 | Date | Spent on | Left |
 |---|---|---|
 | 28 Dec | setup checks and first morning run | 95 |
+| 28 Dec 10:57 | second run, free checks only | 95 |
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.
+Second run at 10:57: this repo is attached and pushing works. All 14 Instagram backups are scheduled as in the table, and YouTube shows only 001 public. Scoreboard re-sent; no video made, as planned for 28 Dec. Scoreboard needs `pip install --break-system-packages cairocffi` in a fresh workspace.
+**29 Dec run:** claim credits, check Instagram Reels, then make the lost boarding pass video for 18:00. If Levi approves it, 005 moves to the first open slot (12 Jan). If he doesn't, 005 goes out, so hold the boarding pass video for a few days: both are about planes.
 One new video a day at 18:00 UK on both accounts, starting 29 Dec, each with a visibly different format. The backlog is big enough: on 28 Dec only send the scoreboard and prepare ideas for the first daily video. Compare formats as results come in.
