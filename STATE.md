@@ -20,8 +20,8 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 |---|---|---|---|
 | 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 29 Dec 18:00, both scheduled (YouTube confirmed private until then) |
 | 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | yes | 30 Dec 18:00, both scheduled (YouTube confirmed private until then) |
-| 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | yes | 31 Dec 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:12 on 28 Dec |
-| 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | yes | 1 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:12 on 28 Dec |
+| 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | yes | 31 Dec 18:00, Instagram scheduled; YouTube sent at 08:13 on 28 Dec, still retrying at 08:20 (YouTube rateLimitExceeded). Don't send it again while it says submitted |
+| 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | yes | 1 Jan 18:00, both scheduled (YouTube mhuv1je6C5I uploaded) |
 | 008 Phantom jam | ce070bc5-bfa6-4ed5-80b0-5da452691573 | yes | 2 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
 | 006 Three doors | 980de8e6-e5fe-4106-b8ac-77167bfb8153 | yes | 3 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
 | 007 Bus wait | c1ee1d24-5632-406a-bd7a-099bb04dbfa4 | yes | 4 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
@@ -32,6 +32,8 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 | 015 Six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | yes | 9 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
 | 014 When to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | yes | 10 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
 | 012 Random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | yes | 11 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 28 Dec at 08:25 |
+
+**vidIQ trap:** editing or publishing one destination clears the planned time on the other, and a YouTube post with no time goes public immediately. Always read the draft just before publishing, and set `publishAt` again on the destination itself if it shows null.
 
 ## Daily scoreboard (required every morning)
 Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (one row per posted video, in posting order), run `python3 tools/dashboard.py data dashboard.png`, look at it, send it. Leave a cell empty if it wasn't checked; never write 0 for unknown.
