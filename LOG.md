@@ -27,7 +27,7 @@ All use `lib/kit.py`, sound effects only, and end with "A new simulation every d
 - **014 When to stop:** view 37 of 100 flats, then take the first better one: best flat 37% of the time. Random pick 1%.
 - **015 Six rolls:** 66% see a six in 6 rolls; 13 rolls for 90%.
 
-## 016 Lost boarding pass (made 2026-12-28 for 29 Dec, awaiting approval)
+## 016 Lost boarding pass (made 2026-12-28 for 29 Dec, approved)
 - **Hook:** 100 seats. One lost boarding pass. Do YOU get your seat?
 - **Format:** seat map filling up, reveal, one split bar. 23 s, sound effects only.
 - **Results:** your own seat in 51% of 10,000 flights (exact answer 50%). The last seat was yours or passenger 1's every time.

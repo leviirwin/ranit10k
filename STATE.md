@@ -10,7 +10,7 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
-- "go" on 016 Lost boarding pass for 29 Dec 18:00 (setup conversation). Not approved yet. If approved, 005 moves to 12 Jan 18:00.
+- Nothing. He typed go for 016 Lost boarding pass on 2026-12-28 at 11:25, for 29 Dec 18:00, with 005 moving to 12 Jan 18:00.
 - He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
 - He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
 
@@ -19,7 +19,7 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 
 | Video | vidIQ postId | Approved | Slot |
 |---|---|---|---|
-| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 29 Dec 18:00, both scheduled (YouTube confirmed private until then) |
+| 016 Lost boarding pass (daily video) | c79f49d3-cb77-4402-962c-4105769155fa | yes | 29 Dec 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:07 on 29 Dec |
 | 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | yes | 30 Dec 18:00, both scheduled (YouTube confirmed private until then) |
 | 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | yes | 31 Dec 18:00, both scheduled (YouTube P_Vp2u6cScc uploaded) |
 | 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | yes | 1 Jan 18:00, both scheduled (YouTube mhuv1je6C5I uploaded) |
@@ -33,6 +33,7 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 | 015 Six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | yes | 9 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
 | 014 When to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | yes | 10 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
 | 012 Random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | yes | 11 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
+| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 12 Jan 18:00, Instagram scheduled; YouTube still set for 29 Dec until the setup conversation moves it at 08:07 on 29 Dec |
 
 **vidIQ trap:** editing or publishing one destination clears the planned time on the other, and a YouTube post with no time goes public immediately. Always read the draft just before publishing, and set `publishAt` again on the destination itself if it shows null.
 
@@ -66,6 +67,6 @@ Log every spend: date, what, credits left.
 Second run at 10:57: this repo is attached and pushing works. All 14 Instagram backups are scheduled as in the table, and YouTube shows only 001 public. Scoreboard re-sent; no video made, as planned for 28 Dec. Scoreboard needs `pip install --break-system-packages cairocffi` in a fresh workspace.
 **29 Dec run:** the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.
 - Still do: scoreboard, credit claim, Instagram Reels check.
-- Read "Waiting on Levi" for whether he has said go. If he hasn't, remind him in one line to reply in the setup conversation; without a go, 005 posts at 18:00 as scheduled.
+- 016 is approved, so there is nothing to approve for 29 Dec. The setup conversation swaps YouTube at 08:07 on 29 Dec. Don't touch 005 or 016.
 - If time allows, prepare the video for 30 Dec.
 One new video a day at 18:00 UK on both accounts, starting 29 Dec, each with a visibly different format. The backlog is big enough: on 28 Dec only send the scoreboard and prepare ideas for the first daily video. Compare formats as results come in.
