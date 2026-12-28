@@ -4,8 +4,8 @@
 - **Format:** queue race, then 10,000-run tally, then the fix. 23.5 s, sound effects only, no voice.
 - **Results:** your queue is fastest 34.4% of runs; long waits 9.3% to 6.5% with one shared line (30% fewer).
 - **Assumptions:** 3 equal queues, 4 people each, exponential serving times. Second test: shoppers join the shortest queue, tills 85% busy, long = over 5x average serving time. The example race was picked as one where you lose, and is labelled as an example.
-- **Views / retention / follows:** none yet
-- **Lesson:** none yet
+- **Views / retention / follows (28 Dec 07:42 UK, about 6 h after posting):** Instagram 803 views, 591 people reached, 59% watched on average (13.6 of 23 s), 31% skipped early, 5 likes, 0 comments, shares, saves or follows. YouTube 0 views, 0 followers (channel total, may lag).
+- **Lesson:** Instagram gave a brand-new account real reach, but nobody followed. The ending asks for a comment and never gives a reason to follow. Test: say plainly on screen what following gets you, and compare follows per 1,000 views. One video is not enough to be sure.
 
 ## Backups 002 to 005 (made 2026-12-28, approved 2026-12-28)
 All use `lib/kit.py` and sound effects only. Results are from 10,000 runs.
