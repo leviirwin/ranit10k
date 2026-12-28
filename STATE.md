@@ -10,6 +10,7 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
+- His quick opinions on ten format experiments (`experiments/NOTES.md`), in the setup conversation. They are prototypes: don't post them.
 - Nothing. He typed go for 016 Lost boarding pass on 2026-12-28 at 11:25, for 29 Dec 18:00, with 005 moving to 12 Jan 18:00.
 - He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
 - He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
