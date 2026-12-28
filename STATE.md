@@ -10,17 +10,17 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
-- "go" on backups 002 to 005 (sent 2026-12-28 in the setup conversation).
+- Nothing. He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
 
 ## Backup queue
 Target: 7 approved backups, one in each of the next 7 daily slots. Refill when the queue drops to 4 or fewer. The times below are planned only until Approved says yes.
 
 | Video | vidIQ postId | Approved | Slot |
 |---|---|---|---|
-| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | not yet | 29 Dec 18:00 |
-| 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | not yet | 30 Dec 18:00 |
-| 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | not yet | 31 Dec 18:00 |
-| 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | not yet | 1 Jan 18:00 |
+| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 29 Dec 18:00, both sent for scheduling |
+| 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | yes | 30 Dec 18:00, both sent for scheduling |
+| 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | yes | 31 Dec 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:12 on 28 Dec |
+| 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | yes | 1 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:12 on 28 Dec |
 
 ## Daily scoreboard (required every morning)
 Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (one row per posted video, in posting order), run `python3 tools/dashboard.py data dashboard.png`, look at it, send it. Leave a cell empty if it wasn't checked; never write 0 for unknown.
