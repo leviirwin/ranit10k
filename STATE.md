@@ -38,7 +38,7 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 ## Daily scoreboard (required every morning)
 Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (one row per posted video, in posting order), run `python3 tools/dashboard.py data dashboard.png`, look at it, send it. Leave a cell empty if it wasn't checked; never write 0 for unknown.
 
-vidIQ credits: 110 left on 2026-12-28 at 07:42, 150 refill on 28 Jan. Daily claim opens 29 Dec. Free: vidiq_user_channels (YouTube followers and total views). 5 credits each: Instagram followers, Instagram Reels, YouTube per-video report.
+vidIQ credits: 95 left on 2026-12-28 at 10:06, 150 refill on 28 Jan. Daily claim opens 29 Dec. Free: vidiq_user_channels (YouTube followers and total views, but its totals lag by hours on this new channel: it said 0 when the video had 267. If it looks stale, use vidiq_user_videos, 5 credits, which lists every video's views). 5 credits each: Instagram followers, Instagram Reels, YouTube per-video report.
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.
