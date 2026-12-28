@@ -37,3 +37,17 @@ def go(draw,total,hits,out,stills,beat=.5,bass=58):
         s=surface(draw,i/FPS);p.stdin.write(np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,2::-1].tobytes())
     p.stdin.close();assert p.wait()==0
     os.replace('tmp.mp4',out)
+def head(c,a,b,ca=INK,cb=YOU,s=84): text(c,a,320,s,ca);text(c,b,430,s,cb)
+def results(c,u,title,sub,items,foot=None):
+    """items: (label, bar 0..1, value text, colour, delay)"""
+    text(c,title,320,78);text(c,sub,405,48,DIM)
+    for i,(l,v,s,col,d) in enumerate(items):
+        q=ease((u-d)/.7);y=600+i*280
+        if u>d:
+            text(c,l,y,56,x=110,al='l',fit=860);rr(c,110,y+40,860,130,26,OFF);rr(c,110,y+40,max(26,860*v*q),130,26,col)
+            inside=860*v>330;text(c,s,y+130,80,BG if inside else INK,x=145 if inside else 145+max(0,860*v),al='l',a=q)
+    if foot:note(c,foot)
+def end(c,u,a,b,q,col=YOU):
+    text(c,a,740,84);text(c,b,850,84,col);text(c,q,1080,64,a=ease((u-.8)/.4));text(c,'A new simulation every day',1200,42,DIM,a=ease((u-1.3)/.4))
+def line(c,pts,col,w=6,a=1):
+    c.new_path();[c.line_to(*p) for p in pts];c.set_line_width(w);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND);c.set_source_rgba(*col,a);c.stroke()

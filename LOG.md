@@ -13,3 +13,16 @@ All use `lib/kit.py` and sound effects only. Results are from 10,000 runs.
 - **003 Shared birthday:** room fills up, then a curve. 23 people 51%, 50 people 97%. Assumes even birthdays, no leap years.
 - **004 Coin streak:** flips, then a bar chart. 81% of 100-flip sets have a streak of 6+, 8% reach 10+.
 - **005 Plane boarding:** three-way race. Against back rows first, random takes 24% less time and windows first 44% less. Assumes 20 rows of 3+3, random bag times, a delay for passing seated people, nobody travelling as a group.
+
+## Backups 006 to 015 (made 2026-12-28, awaiting approval)
+All use `lib/kit.py`, sound effects only, and end with "A new simulation every day". Results are from 10,000 runs each.
+- **006 Three doors:** switching wins 67%, staying 33%. Host knows and always opens an empty door.
+- **007 Bus wait:** regular buses 5 min average wait, random buses 10 min, same number of buses.
+- **008 Phantom jam:** ring road, 14 cars, 84 cells. A 25% chance of easing off each step cuts average speed to 60%.
+- **009 Hundred boxes:** guessing 0 wins, following loops 30%.
+- **010 Best team:** winning 60% of matches wins a 16-team knockout 13% of the time; 80% wins it 40%.
+- **011 Double bet:** £1,000, £10 first bet, up to 200 spins, one zero. 69% couldn't afford the next bet; £906 left on average.
+- **012 Random walk:** 1,000 steps, 28 from the start on average.
+- **013 Secret spread:** 1,000 people, each knower tells 1 random person a day. Half know by day 10, all by day 18.
+- **014 When to stop:** view 37 of 100 flats, then take the first better one: best flat 37% of the time. Random pick 1%.
+- **015 Six rolls:** 66% see a six in 6 rolls; 13 rolls for 90%.
