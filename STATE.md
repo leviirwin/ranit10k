@@ -7,10 +7,16 @@ Updated: 2026-12-28
 - **Brand:** `brand/profile-picture.png`. Dark navy, yellow for "you", Poppins Bold.
 
 ## Posted
-- 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: submitted at the same time; confirm it is live. Never post it again.
+- 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
 - Nothing.
 
+## Backup queue
+Empty. Target: 7 approved backups, one in each of the next 7 daily slots.
+
+| Video | vidIQ postId | Approved | Slot |
+|---|---|---|---|
+
 ## Next step
-Make the coming week's batch, one video a morning, each with a visibly different format (see IDEAS.md). Send the batch for one approval.
+One video a day at 18:00 UK on both accounts, starting 29 Dec. On 28 Dec, make the first backups and send them for approval. Vary the format (see IDEAS.md).
