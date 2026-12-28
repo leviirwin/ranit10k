@@ -6,8 +6,11 @@ Updated: 2026-12-28
 - **Instagram:** @ranit10k_sim. Linked in vidIQ and able to publish (checked 2026-12-28).
 - **Brand:** `brand/profile-picture.png`. Dark navy, yellow for "you", Poppins Bold.
 
+## Posted
+- 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: submitted at the same time; confirm it is live. Never post it again.
+
 ## Waiting on Levi
-- "go" on video 001. It is loaded as a vidIQ draft (list drafts before making another). Not approved or posted yet.
+- Nothing.
 
 ## Next step
-Post 001 once Levi says go. Check whether it is already live first, so it never posts twice. Then make 002 with a visibly different format (see IDEAS.md).
+Make the coming week's batch, one video a morning, each with a visibly different format (see IDEAS.md). Send the batch for one approval.
