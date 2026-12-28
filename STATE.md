@@ -38,7 +38,26 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 ## Daily scoreboard (required every morning)
 Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (one row per posted video, in posting order), run `python3 tools/dashboard.py data dashboard.png`, look at it, send it. Leave a cell empty if it wasn't checked; never write 0 for unknown.
 
-vidIQ credits: 95 left on 2026-12-28 at 10:06, 150 refill on 28 Jan. Daily claim opens 29 Dec. Free: vidiq_user_channels (YouTube followers and total views, but its totals lag by hours on this new channel: it said 0 when the video had 267. If it looks stale, use vidiq_user_videos, 5 credits, which lists every video's views). 5 credits each: Instagram followers, Instagram Reels, YouTube per-video report.
+## vidIQ credit plan (agreed with Levi, 28 Dec)
+95 credits left on 2026-12-28 at 10:06. Refills to 150 on 28 Jan about 00:12. Never spend so much that credits run out before then.
+
+1. Claim the free daily credits first (opens 29 Dec). Write the amount here: **not known yet**.
+2. Free every day: posting, scheduling, drafts, post status, vidiq_user_channels (YouTube followers and total views; can lag by hours, it said 0 when the video had 267).
+3. Paid, 5 credits each:
+   - Instagram Reels (views, watch time): every other day, starting 29 Dec.
+   - Instagram followers: once a week, on Mondays.
+   - YouTube per-video views (vidiq_user_videos) or retention: once a week, on Mondays.
+   This costs about 118 credits up to 28 Jan, so it only fits if the daily claim adds at least 1 a day. If the claim adds nothing, check Instagram followers only on 4 and 18 Jan, and YouTube per-video once, on 11 Jan (about 90 in total).
+4. If the daily claim is 5 or more, check Instagram Reels every day instead.
+5. If Levi sends screenshots of his stats, use those numbers and skip the paid check.
+6. No paid checks to confirm scheduled videos are private, unless something looks wrong.
+7. The scoreboard still goes out every day. Leave unchecked cells empty; it marks old numbers "last checked" by itself.
+
+Log every spend: date, what, credits left.
+
+| Date | Spent on | Left |
+|---|---|---|
+| 28 Dec | setup checks and first morning run | 95 |
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.

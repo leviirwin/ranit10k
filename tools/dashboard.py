@@ -58,12 +58,13 @@ for k,_,col in S:
     c.new_path();[c.line_to(X(d),960-180*v/m) for d,v in pts[k]];c.set_line_width(5);c.set_line_join(C.LINE_JOIN_ROUND);c.set_source_rgb(*col);c.stroke()
     if pts[k]:d,v=pts[k][-1];dot(c,X(d),960-180*v/m,12,CARD);dot(c,X(d),960-180*v/m,9,col)
 text(c,f'{x0.day} {x0:%b}',1000,26,DIM,False,x=150,al='l');text(c,'today',1000,26,DIM,False,x=X(today))
-# new views per day, last 14 days (only between readings one day apart)
-card(1046,320,'New views per day');key(1102);v={}
+# new views per day; days between readings share the average
+card(1046,320,'New views per day');key(1102);v={};gap=False
 for k,_,_ in S:
     z=series(k+'_views_total')
     for a,b in zip(z,z[1:]):
-        if (b[0]-a[0]).days==1:v[b[0],k]=max(0,b[1]-a[1])
+        n=(b[0]-a[0]).days
+        for i in range(n):v[b[0]-D.timedelta(i),k]=max(0,b[1]-a[1])/n;gap=gap or n>1
 days=[today-D.timedelta(13-i) for i in range(14)];m=max([v.get((d,k),0) for d in days for k,_,_ in S]+[4]);st=nice(m);m=-(-m//st)*st;axes(1134,1305,m,st)
 for i,d in enumerate(days):
     x=165+i*60.5
@@ -80,5 +81,7 @@ for i,q in enumerate(L):
         w=num(q[k+'_views']);b=0 if w is None else 520*w/m;rr(c,390,y+j*21,b,18,4,col);text(c,fmt(w),y+j*21+17,21,DIM,False,x=398+b,al='l')
 if SAMPLE:
     c.save();c.translate(540,860);c.rotate(-.5);text(c,'SAMPLE DATA',0,130,INK,x=0,a=.2);c.restore()
-text(c,'Followers are what count. Views show what to make more of.',1706,24,DIM,False)
+stale=[f'{n} views last checked {last(k+"_views_total")[0].day} {last(k+"_views_total")[0]:%b}' for k,n,_ in S if last(k+'_views_total')[0] not in (None,today)]
+foot=' · '.join(stale+(['days between checks are averaged'] if gap else [])) or 'Followers are what count. Views show what to make more of.'
+text(c,foot,1706,24,DIM,False,fit=1000)
 s.write_to_png(out);print(v and 'ok','verdict:',sub)
