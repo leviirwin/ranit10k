@@ -81,6 +81,7 @@ Log every spend: date, what, credits left.
 | 28 Dec 10:57 | second run, free checks only | 95 |
 | 29 Dec 07:41 | claimed 20 free credits | 115 |
 | 29 Dec 07:42 | Instagram Reels check, 5 | 110 |
+| 29 Dec 08:15 | YouTube list check, 5; moving plane boarding to 12 Jan, 5 | 100 |
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.

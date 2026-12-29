@@ -4,9 +4,9 @@ All approved by Levi (typed go: 002-005 on 28 Dec 01:35, 006-015 on 28 Dec 01:47
 
 | Upload on | Posts at | Video | postId | YouTube publicationId | Title | Done |
 |---|---|---|---|---|---|---|
-| 29 Dec | 29 Dec 18:00 | 016 boarding pass | c79f49d3-cb77-4402-962c-4105769155fa | e81aaad6-c42a-4486-811d-46d3194472e9 | 100 seats, 1 lost boarding pass: do you get your seat? | |
-| 29 Dec | 30 Dec 12:30 | x03 RPS battle | 0c3dd382-c9ee-4e59-819b-85cf42a20dca | 34cd2ea5-4434-45c5-84fd-7f1904aa2301 | Rock, paper, scissors battle: pick your side | |
-| 29 Dec | 31 Dec 12:30 | x06 text chat | b43e3454-e732-45c2-be52-e352714401e8 | 0d753bb2-3a29-4c3a-824a-46963940bf36 | I told Sam to play 1 2 3 4 5 6 | |
+| 29 Dec | 29 Dec 18:00 | 016 boarding pass | c79f49d3-cb77-4402-962c-4105769155fa | e81aaad6-c42a-4486-811d-46d3194472e9 | 100 seats, 1 lost boarding pass: do you get your seat? | aXOrUVVhJHQ, confirmed private until 29 Dec 18:00 |
+| 29 Dec | 30 Dec 12:30 | x03 RPS battle | 0c3dd382-c9ee-4e59-819b-85cf42a20dca | 34cd2ea5-4434-45c5-84fd-7f1904aa2301 | Rock, paper, scissors battle: pick your side | sent 29 Dec 08:09, YouTube limiting, vidIQ retrying: check, do not resend |
+| 29 Dec | 31 Dec 12:30 | x06 text chat | b43e3454-e732-45c2-be52-e352714401e8 | 0d753bb2-3a29-4c3a-824a-46963940bf36 | I told Sam to play 1 2 3 4 5 6 | sent 29 Dec 08:09, YouTube limiting, vidIQ retrying: check, do not resend |
 | 30 Dec | 1 Jan 12:30 | x08 months left | db6b7254-97f8-4394-b765-37d9672def38 | 5b8c8b76-bd43-40a4-928c-9d799e0703dd | How much of your life is actually yours? | |
 | 30 Dec | 2 Jan 12:30 | x04 marble race | b27d33bf-d9c0-4e02-8354-45cd960f349d | 75928f18-5ef4-44b8-90a1-b0c304360b21 | Marble race: pick a colour, no switching | |
 | 30 Dec | 3 Jan 12:30 | x01 voice, friends | c2235028-5b07-445d-b7a0-490da0e142e6 | 505798e1-fcdb-4caf-beff-d57b52a78eba | Why your friends have more friends than you | |
@@ -24,6 +24,10 @@ All approved by Levi (typed go: 002-005 on 28 Dec 01:35, 006-015 on 28 Dec 01:47
 | 3 Jan | 9 Jan 18:00 | 015 six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | 23b362c5-0199-4043-9bce-d83b02b77821 | 6 rolls. Will you get a six? | |
 | 4 Jan | 10 Jan 18:00 | 014 when to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | 29920055-c9c4-46ba-8811-3afae135c2c2 | When should you stop looking and say yes? | |
 | 4 Jan | 11 Jan 18:00 | 012 random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | 43440d2d-0641-4f9b-8142-93f35c83a01f | 1,000 random steps gets you nowhere | |
-| 4 Jan | 12 Jan 18:00 | 005 plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | new one, made on 29 Dec when it is moved off 29 Dec | The fastest way to board a plane | |
+| 4 Jan | 12 Jan 18:00 | 005 plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | new one, made on 29 Dec when it is moved off 29 Dec | The fastest way to board a plane | AJAJ25LJlSg, existing upload rescheduled to 12 Jan 18:00 on 29 Dec, no new upload needed |
 
 Already uploaded and scheduled: 003 (30 Dec), 002 (31 Dec), 004 (1 Jan), 008 (2 Jan), all 18:00. Video 001 is public.
+
+## Notes
+- YouTube limits bursts. Send one upload, wait until it is completed, then send the next.
+- To move a video already on YouTube, use vidiq_update_video (privacyStatus private + new publishAt, 5 credits). The vidIQ draft route failed on 29 Dec and only cleared the time.
