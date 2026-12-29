@@ -1,5 +1,5 @@
 # Format experiments (made 2026-12-28)
-Ten prototypes. On 2026-12-29 at 02:32 Levi said he approves them all but some had frame rate problems. All re-rendered at 60 fps with smoother motion. **Final posts (caption, date) still need his typed go in the setup conversation.**
+Ten prototypes. On 2026-12-29 at 02:32 Levi said he approves them all but some had frame rate problems. All re-rendered at 60 fps with smoother motion. He typed go for the final posts at 03:13.
 Treat his ratings as one opinion, not proof: use them to choose what to test first, then let real numbers decide.
 
 | # | Tests | Topic | Length | Levi's view |

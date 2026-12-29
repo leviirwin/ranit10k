@@ -10,15 +10,15 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
-- "go" on the ten experiments below, sent 2026-12-29 at about 02:40 in the setup conversation. He liked all ten; the exact posts are not approved yet.
+- Nothing. He typed go for the ten experiments on 2026-12-29 at 03:13.
 - Nothing. He typed go for 016 Lost boarding pass on 2026-12-28 at 11:25, for 29 Dec 18:00, with 005 moving to 12 Jan 18:00.
 - He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
 - He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
 
-## Experiments at 12:30 UK (drafts, NOT approved yet)
-Proposed second daily slot, 30 Dec to 8 Jan, next to the 18:00 posts. The setup conversation handles approval and scheduling. If approved, don't make extra daily videos while they run: study the results instead, unless a clear winner is worth repeating. Compare follows and views per format, and remember the two slots differ by time of day too.
+## Experiments at 12:30 UK (approved 29 Dec 03:13, Instagram scheduled)
+Second daily slot, 30 Dec to 8 Jan, next to the 18:00 posts. YouTube uploads follow `YOUTUBE_QUEUE.md` and only the setup conversation does them. **Don't make a daily video or use any YouTube uploads until 8 Jan**: all 3 a day are taken until 4 Jan. Each morning study the results by format, and prepare the next batch from the winners. Compare follows and views per format, and remember the two slots differ by time of day too.
 
-| Video | vidIQ postId | Planned |
+| Video | vidIQ postId | Posts |
 |---|---|---|
 | x03 RPS battle | 0c3dd382-c9ee-4e59-819b-85cf42a20dca | 30 Dec 12:30 |
 | x06 Text chat | b43e3454-e732-45c2-be52-e352714401e8 | 31 Dec 12:30 |
@@ -36,21 +36,21 @@ Target: 7 approved backups, one in each of the next 7 daily slots. Refill when t
 
 | Video | vidIQ postId | Approved | Slot |
 |---|---|---|---|
-| 016 Lost boarding pass (daily video) | c79f49d3-cb77-4402-962c-4105769155fa | yes | 29 Dec 18:00, Instagram scheduled; the setup conversation adds YouTube at 08:07 on 29 Dec |
+| 016 Lost boarding pass (daily video) | c79f49d3-cb77-4402-962c-4105769155fa | yes | 29 Dec 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
 | 003 Shared birthday | a0af11b5-4cff-4f2f-8921-9cd425a06ecb | yes | 30 Dec 18:00, both scheduled (YouTube confirmed private until then) |
 | 002 Sticker album | eb1b78a5-020a-4abf-ac83-382cc72d8a68 | yes | 31 Dec 18:00, both scheduled (YouTube P_Vp2u6cScc uploaded) |
 | 004 Coin streak | f0be7c77-0cc7-4957-b45d-1bedba0896d9 | yes | 1 Jan 18:00, both scheduled (YouTube mhuv1je6C5I uploaded) |
 | 008 Phantom jam | ce070bc5-bfa6-4ed5-80b0-5da452691573 | yes | 2 Jan 18:00, both scheduled (YouTube fCm9UeGa-7k uploaded) |
-| 006 Three doors | 980de8e6-e5fe-4106-b8ac-77167bfb8153 | yes | 3 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 007 Bus wait | c1ee1d24-5632-406a-bd7a-099bb04dbfa4 | yes | 4 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 011 Double bet | 85bf7da3-14f8-47b4-b1a7-b6801b2de168 | yes | 5 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 009 Hundred boxes | e704a432-c286-4c60-a767-f9db8f5ac97c | yes | 6 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 013 Secret spread | bd4d14b2-8d4e-4bca-a413-faba6aa4472e | yes | 7 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 010 Best team | 222cd823-0f62-457e-896d-c75368b90dcb | yes | 8 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 015 Six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | yes | 9 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 014 When to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | yes | 10 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 012 Random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | yes | 11 Jan 18:00, Instagram scheduled; the setup conversation adds YouTube, one a day from 29 Dec at 08:25 |
-| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 12 Jan 18:00, Instagram scheduled; YouTube still set for 29 Dec until the setup conversation moves it at 08:07 on 29 Dec |
+| 006 Three doors | 980de8e6-e5fe-4106-b8ac-77167bfb8153 | yes | 3 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 007 Bus wait | c1ee1d24-5632-406a-bd7a-099bb04dbfa4 | yes | 4 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 011 Double bet | 85bf7da3-14f8-47b4-b1a7-b6801b2de168 | yes | 5 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 009 Hundred boxes | e704a432-c286-4c60-a767-f9db8f5ac97c | yes | 6 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 013 Secret spread | bd4d14b2-8d4e-4bca-a413-faba6aa4472e | yes | 7 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 010 Best team | 222cd823-0f62-457e-896d-c75368b90dcb | yes | 8 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 015 Six rolls | 20852543-5964-4776-b4d8-89d82c1e67fd | yes | 9 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 014 When to stop | 31e5a3ee-62ff-400f-9bd7-f4b684a9d178 | yes | 10 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 012 Random walk | 8b8240d9-7055-49ec-bd79-8b49163c6b8d | yes | 11 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
+| 005 Plane boarding | 4dfe6598-3c1e-4529-a6d2-f8d4e1a66d99 | yes | 12 Jan 18:00, Instagram scheduled; YouTube: see YOUTUBE_QUEUE.md |
 
 **vidIQ trap:** editing or publishing one destination clears the planned time on the other, and a YouTube post with no time goes public immediately. Always read the draft just before publishing, and set `publishAt` again on the destination itself if it shows null.
 
@@ -85,5 +85,4 @@ Second run at 10:57: this repo is attached and pushing works. All 14 Instagram b
 **29 Dec run:** the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.
 - Still do: scoreboard, credit claim, Instagram Reels check.
 - 016 is approved, so there is nothing to approve for 29 Dec. The setup conversation swaps YouTube at 08:07 on 29 Dec. Don't touch 005 or 016.
-- If time allows, prepare the video for 30 Dec.
-One new video a day at 18:00 UK on both accounts, starting 29 Dec, each with a visibly different format. The backlog is big enough: on 28 Dec only send the scoreboard and prepare ideas for the first daily video. Compare formats as results come in.
+Two posts a day until 8 Jan, all approved: experiments at 12:30, backups at 18:00. From 9 Jan go back to one new video a day in the winning formats, so have the first ready for Levi by 8 Jan.
