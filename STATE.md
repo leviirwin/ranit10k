@@ -10,10 +10,26 @@ Updated: 2026-12-28
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
 
 ## Waiting on Levi
-- His quick opinions on ten format experiments (`experiments/NOTES.md`), in the setup conversation. They are prototypes: don't post them.
+- "go" on the ten experiments below, sent 2026-12-29 at about 02:40 in the setup conversation. He liked all ten; the exact posts are not approved yet.
 - Nothing. He typed go for 016 Lost boarding pass on 2026-12-28 at 11:25, for 29 Dec 18:00, with 005 moving to 12 Jan 18:00.
 - He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
 - He typed go for backups 002 to 005 on 2026-12-28 at 01:35, including moving unused ones to later days.
+
+## Experiments at 12:30 UK (drafts, NOT approved yet)
+Proposed second daily slot, 30 Dec to 8 Jan, next to the 18:00 posts. The setup conversation handles approval and scheduling. If approved, don't make extra daily videos while they run: study the results instead, unless a clear winner is worth repeating. Compare follows and views per format, and remember the two slots differ by time of day too.
+
+| Video | vidIQ postId | Planned |
+|---|---|---|
+| x03 RPS battle | 0c3dd382-c9ee-4e59-819b-85cf42a20dca | 30 Dec 12:30 |
+| x06 Text chat | b43e3454-e732-45c2-be52-e352714401e8 | 31 Dec 12:30 |
+| x08 Months left | db6b7254-97f8-4394-b765-37d9672def38 | 1 Jan 12:30 |
+| x04 Marble race | b27d33bf-d9c0-4e02-8354-45cd960f349d | 2 Jan 12:30 |
+| x01 Voice, friends (Instagram AI label on: realistic voice) | c2235028-5b07-445d-b7a0-490da0e142e6 | 3 Jan 12:30 |
+| x02 Learning dots | 5c8fe110-6981-4a19-a23e-ff6b4e670d32 | 4 Jan 12:30 |
+| x07 Quick quiz | 7ed577f7-db0d-46f0-bd53-907879c9d4ea | 5 Jan 12:30 |
+| x10 Doodle socks | 7044dc69-25a4-4461-b763-bf22c6f83dbb | 6 Jan 12:30 |
+| x09 Maze | f336ce71-b83d-41f9-8696-8985f5d368b5 | 7 Jan 12:30 |
+| x05 7-second loop | 74bfb32c-970e-4fb1-a30d-cfffa4b32cd6 | 8 Jan 12:30 |
 
 ## Backup queue
 Target: 7 approved backups, one in each of the next 7 daily slots. Refill when the queue drops to 4 or fewer. The times below are planned only until Approved says yes.
