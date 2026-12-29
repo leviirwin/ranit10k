@@ -25,11 +25,11 @@ def world(c):
     for q in(60,42,24):dot(c,*goal,q,GRN,.25 if q>24 else 1)
 def draw(c,t):
     if t<1.2:text(c,'250 dots.',300,96);text(c,'Nobody told them the way.',420,72,YOU);world(c);dot(c,*st,16,INK);return
-    k=min(int(np.searchsorted(B,t,side='right'))-1,4);n=SHOW[k];H,w=gens[n];f=min(1,(t-B[k])/(DUR[k]-.45));i=min(S,int(f*S));world(c)
-    text(c,f'Attempt {n}',300,110);pc=np.mean(np.hypot(*(H[i]-goal).T)<40)
+    k=min(int(np.searchsorted(B,t,side='right'))-1,4);n=SHOW[k];H,w=gens[n];f=min(1,(t-B[k])/(DUR[k]-.45));z=min(S-1e-6,f*S);i=int(z);m=z-i;Z=H[i]+(H[i+1]-H[i])*m;world(c)
+    text(c,f'Attempt {n}',300,110);pc=np.mean(np.hypot(*(H[i+1 if i>=S-1 else i]-goal).T)<40)
     text(c,f'{pc*100:.0f}% made it',420,76,GRN if pc else DIM)
     for q in range(P):
-        if i>1 and q%3==0:line(c,[tuple(z) for z in H[max(0,i-14):i+1,q]],YOU,3,.35)
-    for q in range(P):dot(c,*H[i,q],9,YOU,.85)
+        if i>1 and q%3==0:line(c,[tuple(o) for o in H[max(0,i-14):i+1,q]]+[tuple(Z[q])],YOU,3,.35)
+    for q in range(P):dot(c,*Z[q],9,YOU,.85)
     if t>B[-1]:rr(c,60,900,960,190,30,BG,.93);text(c,'Should I build a harder one?',1018,62)
 go(draw,TOTAL,[(b,330+60*i,.2,.22) for i,b in enumerate(B[:-1])]+[(B[-1]-1.2,f,.5,.12) for f in(523,659,784)],'x02-evolve.mp4',(.5,3.6,9.6,16.8),beat=.375,bass=50)

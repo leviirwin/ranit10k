@@ -31,9 +31,9 @@ def draw(c,t):
         for y in range(RH):
             for x in range(CW):
                 d=D[(x,y)]
-                if d<=f:
-                    h=colorsys.hsv_to_rgb((d/G*.85+.5)%1,.75,1);a=1 if t<HS+FL else 1-.72*ease((t-HS-FL)/.5);fr=max(0,1-(f-d)/3)
-                    rr(c,X0+x*Z,Y0+y*Z,Z+1,Z+1,0,mix(h,(1,1,1),fr*.8),a*.9)
+                if d<=f+1:
+                    h=colorsys.hsv_to_rgb((d/G*.85+.5)%1,.75,1);a=1 if t<HS+FL else 1-.72*ease((t-HS-FL)/.5);fr=max(0,min(1,1-(f-d)/3));gr=min(1,max(0,(f+1-d)/2)) if t<HS+FL else 1
+                    rr(c,X0+x*Z,Y0+y*Z,Z+1,Z+1,0,mix(h,(1,1,1),fr*.8),a*.9*gr)
     if t>=HS+FL:n=max(2,int(ease((t-HS-FL)/1.3)*len(PT)));line(c,[ct(p) for p in PT[:n]],(1,1,1),15)
     c.new_path()
     for y in range(RH):

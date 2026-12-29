@@ -36,13 +36,13 @@ def icon(c,k,x,y,z=1):
         for q in(-1,1):c.new_path();c.arc(x+q*13*z,y+16*z,8*z,0,7);c.set_line_width(6*z);c.set_source_rgb(*RED);c.stroke()
 I=1.6;TOTAL=I+len(F)/30+2.4
 def draw(c,t):
-    rr(c,*AR,30,(.09,.105,.165));f=int(max(0,t-I)*30);e=f>=len(F);x,k=F[min(f,len(F)-1)]
+    rr(c,*AR,30,(.09,.105,.165));z=max(0,t-I)*30;f=int(z);e=f>=len(F);x,k=F[min(f,len(F)-1)];x=x+(F[min(f+1,len(F)-1)][0]-x)*(z-f)
     if t<I:text(c,'Pick one. Now.',290,110,YOU)
     elif not e:text(c,'Who survives?',290,96)
     else:text(c,f'{NM[WIN]} WINS',290,120,CL[WIN])
     ct=np.bincount(k,minlength=3)
     for q in range(3):icon(c,q,170+q*300,420,1.2);text(c,str(ct[q]),440,72,CL[q],x=270+q*300)
     for a in range(len(k)):icon(c,k[a],x[a,0],x[a,1],1)
-    if e:rr(c,140,900,800,210,34,BG,.94);text(c,'Did you call it?',985,76);text(c,'Rematch tomorrow?',1070,56,DIM)
+    if e:rr(c,140,900,800,210,34,BG,.94);text(c,'Did you call it?',985,76);text(c,'Want a rematch?',1070,56,DIM)
 hits=[(I+f/30,[180,420,900][(i*7)%3],.03,.13) for i,f in enumerate(ev)]+[(I+len(F)/30,f,.5,.16) for f in(392,494,587)]
 go(draw,TOTAL,hits,'x03-rps-battle.mp4',(.6,5,11,TOTAL-1),beat=.33,bass=60)

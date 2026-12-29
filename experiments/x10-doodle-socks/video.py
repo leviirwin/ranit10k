@@ -11,7 +11,7 @@ while True:
     if k==5:break
 PAPER=(.985,.97,.925);PEN=(.13,.15,.27);RP=(.85,.2,.2);HF='Patrick Hand';MF='Permanent Marker';J=random.Random()
 CO=[(.93,.45,.42),(.35,.62,.88),(.98,.77,.3),(.45,.75,.5),(.72,.55,.88),(.95,.6,.3),(.4,.75,.75),(.9,.55,.72),(.62,.66,.72),(.65,.5,.38)]
-def wob(c,pts,col=PEN,w=6,fill=None,close=False,j=2.6):
+def wob(c,pts,col=PEN,w=6,fill=None,close=False,j=1.5):
     q=[(x+J.uniform(-j,j),y+J.uniform(-j,j)) for x,y in pts];c.new_path();[c.line_to(*p) for p in q]
     if close:c.close_path()
     c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND)
@@ -19,19 +19,19 @@ def wob(c,pts,col=PEN,w=6,fill=None,close=False,j=2.6):
     c.set_source_rgb(*col);c.set_line_width(w);c.stroke()
 SK=[(-22,-62),(22,-62),(23,-20),(25,14),(48,30),(62,48),(52,66),(20,66),(-8,56),(-22,32),(-23,-10)]
 def sock(c,x,y,i,z=1,rot=0,flip=1,face=False):
-    c.save();c.translate(x,y);c.rotate(rot);c.scale(z*flip,z);wob(c,SK,fill=CO[i//2],close=True,j=1.6);wob(c,[(-22,-44),(22,-44)],w=4)
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(z*flip,z);wob(c,SK,fill=CO[i//2],close=True,j=1.0);wob(c,[(-22,-44),(22,-44)],w=4)
     if i//2%2:wob(c,[(-20,-12),(22,-12)],(1,1,1),5);wob(c,[(-20,10),(24,10)],(1,1,1),5)
     if face:dot(c,-7,-22,4,PEN);dot(c,10,-22,4,PEN);wob(c,[(-6,2),(2,-5),(11,2)],w=4,j=1)
     c.restore()
 def home(i):p=i//2;return 160+(p%5)*180+(i%2)*62,690+(p//5)*215
 def machine(c,x,y,t,shake):
-    dx=J.uniform(-7,7)*shake;c.save();c.translate(x+dx,y);wob(c,[(-170,-200),(170,-200),(170,200),(-170,200)],fill=(1,1,1),close=True,w=8);wob(c,[(-170,-130),(170,-130)]);wob(c,[(-130,-165),(-60,-165)],w=8);dot(c,120,-165,14,RP)
+    dx=6*math.sin(t*38)*shake;c.save();c.translate(x+dx,y);wob(c,[(-170,-200),(170,-200),(170,200),(-170,200)],fill=(1,1,1),close=True,w=8);wob(c,[(-170,-130),(170,-130)]);wob(c,[(-130,-165),(-60,-165)],w=8);dot(c,120,-165,14,RP)
     wob(c,[(112*math.cos(a/14*6.283),40+112*math.sin(a/14*6.283)) for a in range(14)],fill=(.75,.88,.96),close=True,w=8)
     for q in(-45,45):dot(c,q,10,11,PEN)
     wob(c,[(-45,70),(-15,92),(15,92),(45,70)] if not shake else [(-40,85),(-15,62),(15,62),(40,85)],w=8);c.restore()
 def tt(c,s,y,z=92,col=PEN,f=HF,a=1):tf(c,s,540,y,z,col,f,a=a,fit=970)
 def draw(c,t):
-    J.seed(int(t*8));bg(c,PAPER)
+    J.seed(int(t*5));bg(c,PAPER)
     for y in range(200,1920,72):line(c,[(0,y),(1080,y)],(.80,.87,.93),2)
     line(c,[(75,0),(75,1920)],(.95,.72,.72),3);L=sorted(LOST)
     if t<3:

@@ -1,5 +1,5 @@
 # Format experiments (made 2026-12-28)
-Ten prototypes for Levi's quick opinion. **Not approved, not drafted in vidIQ. Don't post them or count them as backups.**
+Ten prototypes. On 2026-12-29 at 02:32 Levi said he approves them all but some had frame rate problems. All re-rendered at 60 fps with smoother motion. **Final posts (caption, date) still need his typed go in the setup conversation.**
 Treat his ratings as one opinion, not proof: use them to choose what to test first, then let real numbers decide.
 
 | # | Tests | Topic | Length | Levi's view |
@@ -16,6 +16,7 @@ Treat his ratings as one opinion, not proof: use them to choose what to test fir
 | x10 | Hand-drawn cartoon | Why you have odd socks | 22 s | |
 
 Notes
+- Render at 60 fps from now on (default in `lib/kit.py`). Interpolate between simulation steps, or motion looks jerky.
 - Voice is Kokoro, free and offline: `pip install kokoro-onnx soundfile`, plus `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` from the kokoro-onnx GitHub release `model-files-v1.0`, in `~/tts`. See `speak()` in `lib/kit.py`.
 - x10 needs the Patrick Hand and Permanent Marker fonts (google/fonts on GitHub) in `~/.fonts`.
 - x03 and x04 show one run picked for being exciting, so never call them typical.

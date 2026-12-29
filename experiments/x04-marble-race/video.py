@@ -61,7 +61,7 @@ cam=[];y0=0
 for f in range(len(F)):
     tgt=min(max(0,A[f,:,1].max()-1080),FIN-1250);y0+=(tgt-y0)*.09;cam.append(y0)
 def draw(c,t):
-    f=min(len(F)-1,int(max(0,t-I)*30));o=cam[f];e=A[f,:,1].max()>=FIN
+    z=min(len(F)-1.001,max(0,t-I)*30);f=int(z);m=z-f;AF=A[f]+(A[f+1]-A[f])*m;o=cam[f]+(cam[f+1]-cam[f])*m;e=A[f,:,1].max()>=FIN
     for a in(28,1040):rr(c,a,470 if o<470 else 0,12,1920,4,OFF)
     for x,y,q in PG:
         if -40<y-o<1960:dot(c,x,y-o,q,(.36,.41,.56))
@@ -71,7 +71,7 @@ def draw(c,t):
         for i in range(26):
             for j in range(2):rr(c,40+i*38.5,FIN-o+j*30,38.5,30,0,INK if (i+j)%2 else (.1,.1,.14))
     for i in range(5):
-        x,y=A[f,i];y-=o
+        x,y=AF[i];y-=o
         if y<230 and t>I:y=226;line(c,[(x-14,250),(x,234),(x+14,250)],COL[i],6)
         else:dot(c,x,y,MR,COL[i]);dot(c,x-9,y-10,8,INK,.6)
     c.rectangle(0,0,1080,215);c.set_source_rgba(*BG,.93);c.fill()

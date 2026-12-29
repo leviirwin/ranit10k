@@ -1,7 +1,7 @@
 """Shared drawing, sound and render helpers."""
 import math,os,subprocess,sys,wave
 import numpy as np, cairocffi as C
-W,H,FPS=1080,1920,30
+W,H,FPS=1080,1920,60
 BG=(.055,.065,.11);INK=(.96,.96,.93);DIM=(.62,.66,.76);YOU=(1,.78,.16);RED=(1,.36,.35);GRN=(.25,.85,.58);BLU=(.36,.55,.98);OFF=(.15,.17,.26)
 def ease(x): x=max(0,min(1,x)); return 1-(1-x)**3
 def mix(a,b,t): return tuple(p+(q-p)*t for p,q in zip(a,b))
