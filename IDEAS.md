@@ -14,3 +14,10 @@ Vary the format each time. Check demand before building.
 - **Assumption on screen:** first passenger sits at random; others take their own seat, or a random free one if it is taken.
 - **Test:** end with a plain reason to follow, "Follow for a new simulation every day", to compare with 001's 0 follows from 803 views.
 - **Caution:** 005 is also about planes. If 005 goes out on 29 Dec, use this on a later day.
+
+## Candidates for the batch from 9 January (tested 29 Dec, not built)
+Pick by the format that wins, then use the topic that fits it. Figures are from 10,000 quick runs; the final video must rerun them itself.
+- **Snakes and ladders, how long can one game last?** One player, classic layout, exact roll needed to finish: 39 rolls on average, shortest 7, longest 322. Fits a live race, a quiz or a voiceover.
+- **Noughts and crosses played completely at random:** first player wins 58%, second 29%, draw 12%. Fits pick a side or a quiz.
+- **1,000 people flip a coin, tails are out:** about 10 rounds to finish, and 73% of games end with exactly one winner (the rest wipe everyone out). Fits a live battle: "would you be the last one standing?"
+- **Sequels if they win:** harder maze (x09), harder course for the learning dots (x02), new marble course (x04), battle rematch (x03).

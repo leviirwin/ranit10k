@@ -6,6 +6,8 @@
 - **Assumptions:** 3 equal queues, 4 people each, exponential serving times. Second test: shoppers join the shortest queue, tills 85% busy, long = over 5x average serving time. The example race was picked as one where you lose, and is labelled as an example.
 - **Views / retention / follows (28 Dec 07:42 UK, about 6 h after posting):** Instagram 803 views, 591 people reached, 59% watched on average (13.6 of 23 s), 31% skipped early, 5 likes, 0 comments, shares, saves or follows. YouTube 267 views and 1 like at 08:29 UK, 0 followers.
 - **Lesson:** Instagram gave a brand-new account real reach, but nobody followed. The ending asks for a comment and never gives a reason to follow. Test: say plainly on screen what following gets you, and compare follows per 1,000 views. One video is not enough to be sure.
+- **29 Dec 07:42 UK, about 30 h after posting:** Instagram 1,334 views, 9 likes, 1 share, 1 save, 0 comments, 57.6% watched (13.2 s), 34% skipped early. YouTube 311 views, 0 followers. Instagram followers not checked.
+- **Lesson (29 Dec):** Instagram kept showing it on day two (531 more views in 24 h) while YouTube nearly stopped (44 more). So judge Instagram videos after at least a day, not a few hours, and compare videos at the same age.
 
 ## Backups 002 to 005 (made 2026-12-28, approved 2026-12-28)
 All use `lib/kit.py` and sound effects only. Results are from 10,000 runs.

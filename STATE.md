@@ -1,5 +1,5 @@
 # State (read first, update last)
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - **Goal:** 10,000 followers on one platform before 1 Jan 2028.
 - **YouTube:** @ranit10k-sim. Linked in vidIQ and able to publish (checked 2026-12-28).
@@ -60,14 +60,15 @@ Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (
 ## vidIQ credit plan (agreed with Levi, 28 Dec)
 95 credits left on 2026-12-28 at 10:06. Refills to 150 on 28 Jan about 00:12. Never spend so much that credits run out before then.
 
-1. Claim the free daily credits first (opens 29 Dec at 00:00 UTC; tried at 10:57 on 28 Dec, nothing added yet). Write the amount here: **not known yet**.
+1. Claim the free daily credits first (opens 29 Dec at 00:00 UTC; tried at 10:57 on 28 Dec, nothing added yet). Amount: **20 on 29 Dec** (07:41 UK). The balance shows these as a bonus pot with a maximum of 20, so unused ones may not build up. Compare tomorrow's claim and total.
 2. Free every day: posting, scheduling, drafts, post status, vidiq_user_channels (YouTube followers and total views; can lag by hours, it said 0 when the video had 267).
 3. Paid, 5 credits each:
    - Instagram Reels (views, watch time): every other day, starting 29 Dec.
    - Instagram followers: once a week, on Mondays.
    - YouTube per-video views (vidiq_user_videos) or retention: once a week, on Mondays.
    This costs about 118 credits up to 28 Jan, so it only fits if the daily claim adds at least 1 a day. If the claim adds nothing, check Instagram followers only on 4 and 18 Jan, and YouTube per-video once, on 11 Jan (about 90 in total).
-4. If the daily claim is 5 or more, check Instagram Reels every day instead.
+4. If the daily claim is 5 or more, check Instagram Reels every day instead. **This applies from 29 Dec.**
+   Proposed to Levi on 29 Dec, NOT agreed yet: if the claim is 20 every day, also check Instagram followers and YouTube per-video numbers daily (15 a day in total, all covered by the claim). Until he agrees, both stay weekly on Mondays.
 5. If Levi sends screenshots of his stats, use those numbers and skip the paid check.
 6. No paid checks to confirm scheduled videos are private, unless something looks wrong.
 7. The scoreboard still goes out every day. Leave unchecked cells empty; it marks old numbers "last checked" by itself.
@@ -78,11 +79,16 @@ Log every spend: date, what, credits left.
 |---|---|---|
 | 28 Dec | setup checks and first morning run | 95 |
 | 28 Dec 10:57 | second run, free checks only | 95 |
+| 29 Dec 07:41 | claimed 20 free credits | 115 |
+| 29 Dec 07:42 | Instagram Reels check, 5 | 110 |
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.
 Second run at 10:57: this repo is attached and pushing works. All 14 Instagram backups are scheduled as in the table, and YouTube shows only 001 public. Scoreboard re-sent; no video made, as planned for 28 Dec. Scoreboard needs `pip install --break-system-packages cairocffi` in a fresh workspace.
-**29 Dec run:** the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.
-- Still do: scoreboard, credit claim, Instagram Reels check.
+**29 Dec morning run done (07:41):** scoreboard sent, 20 credits claimed, Reels checked, all 25 Instagram posts confirmed scheduled. YouTube still showed 005 uploaded, as expected before the 08:07 swap; this run did not touch it. Only one video is out, so formats can't be compared yet.
+**30 Dec run:** claim credits, check Reels, compare 016 with 001 at a similar age (001 had 803 views about 6 h after posting and 1,334 at 30 h). When several videos have been out for a day, add a `format` column to `data/videos.csv` and a format comparison to the scoreboard.
+**Next batch:** candidates with tested numbers are in IDEAS.md. Build from the winning formats once the experiments have results, about 4 to 6 Jan, and send by 7 Jan.
+
+Notes for 29 Dec, written the day before: the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.
 - 016 is approved, so there is nothing to approve for 29 Dec. The setup conversation swaps YouTube at 08:07 on 29 Dec. Don't touch 005 or 016.
 Two posts a day until 8 Jan, all approved: experiments at 12:30, backups at 18:00. From 9 Jan go back to one new video a day in the winning formats, so have the first ready for Levi by 8 Jan.
