@@ -1,13 +1,13 @@
 # YouTube upload queue
 All approved by Levi (typed go: 002-005 on 28 Dec 01:35, 006-015 on 28 Dec 01:47, 016 on 28 Dec 11:25, x01-x10 on 29 Dec 03:13). Instagram is already scheduled for all.
-**Only the setup conversation uploads these**, 3 a day just after 08:00 UK (free vidIQ limit). Work from the top. Times are UK (UTC in winter). YouTube channel: UC8g2Z1eORTOYiL9hCR0stnA.
+**Only the setup conversation uploads these**, 3 a day at about 09:30 UK (free vidIQ limit). Work from the top. Times are UK (UTC in winter). YouTube channel: UC8g2Z1eORTOYiL9hCR0stnA.
 
 | Upload on | Posts at | Video | postId | YouTube publicationId | Title | Done |
 |---|---|---|---|---|---|---|
 | 29 Dec | 29 Dec 18:00 | 016 boarding pass | c79f49d3-cb77-4402-962c-4105769155fa | e81aaad6-c42a-4486-811d-46d3194472e9 | 100 seats, 1 lost boarding pass: do you get your seat? | aXOrUVVhJHQ, confirmed private until 29 Dec 18:00 |
 | 29 Dec | 30 Dec 12:30 | x03 RPS battle | 0c3dd382-c9ee-4e59-819b-85cf42a20dca | 34cd2ea5-4434-45c5-84fd-7f1904aa2301 | Rock, paper, scissors battle: pick your side | TNyx6K9NIXE, uploaded 29 Dec |
 | 29 Dec | 31 Dec 12:30 | x06 text chat | b43e3454-e732-45c2-be52-e352714401e8 | 0d753bb2-3a29-4c3a-824a-46963940bf36 | I told Sam to play 1 2 3 4 5 6 | HeJI6sFHVAA, uploaded 29 Dec |
-| 30 Dec | 1 Jan 12:30 | x08 months left | db6b7254-97f8-4394-b765-37d9672def38 | 5b8c8b76-bd43-40a4-928c-9d799e0703dd | How much of your life is actually yours? | |
+| 30 Dec | 1 Jan 12:30 | x08 months left | db6b7254-97f8-4394-b765-37d9672def38 | 5b8c8b76-bd43-40a4-928c-9d799e0703dd | How much of your life is actually yours? | sent 30 Dec 08:08, YouTube limiting, vidIQ retrying: check, do not resend |
 | 30 Dec | 2 Jan 12:30 | x04 marble race | b27d33bf-d9c0-4e02-8354-45cd960f349d | 75928f18-5ef4-44b8-90a1-b0c304360b21 | Marble race: pick a colour, no switching | |
 | 30 Dec | 3 Jan 12:30 | x01 voice, friends | c2235028-5b07-445d-b7a0-490da0e142e6 | 505798e1-fcdb-4caf-beff-d57b52a78eba | Why your friends have more friends than you | |
 | 31 Dec | 3 Jan 18:00 | 006 three doors | 980de8e6-e5fe-4106-b8ac-77167bfb8153 | 85818b89-b6a5-4275-8fb3-f15e2c77f248 | 3 doors, 1 prize: stay or switch? | |
@@ -31,3 +31,4 @@ Already uploaded and scheduled: 003 (30 Dec), 002 (31 Dec), 004 (1 Jan), 008 (2 
 ## Notes
 - YouTube limits bursts. Send one upload, wait until it is completed, then send the next.
 - To move a video already on YouTube, use vidiq_update_video (privacyStatus private + new publishAt, 5 credits). The vidIQ draft route failed on 29 Dec and only cleared the time.
+- Uploads sent just after 08:00 were held up for over 10 minutes on both 29 and 30 Dec, even one at a time. On 29 Dec both had gone through by 09:30, so the daily job now runs at 09:30.
