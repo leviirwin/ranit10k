@@ -1,5 +1,5 @@
 # State (read first, update last)
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 - **Goal:** 10,000 followers on one platform before 1 Jan 2028.
 - **YouTube:** @ranit10k-sim. Linked in vidIQ and able to publish (checked 2026-12-28).
@@ -8,6 +8,8 @@ Updated: 2026-12-29
 
 ## Posted
 - 001 Supermarket queue, 2026-12-28 about 01:22 UK. Levi approved it. YouTube: https://www.youtube.com/watch?v=Vw6O_U1vE9c. Instagram: https://www.instagram.com/reel/DheT8L9TQ1W/. Both confirmed live. Never post it again.
+
+- 016 Lost boarding pass, 2026-12-29 18:06 UK on Instagram: https://www.instagram.com/reel/Dhirm0XKHw-/. YouTube: https://www.youtube.com/watch?v=aXOrUVVhJHQ (set for 18:00; the channel now counts 2 videos). Never post it again.
 
 ## Waiting on Levi
 - Nothing. He typed go for the ten experiments on 2026-12-29 at 03:13.
@@ -60,7 +62,7 @@ Add today's row to `data/daily.csv` (running totals), update `data/videos.csv` (
 ## vidIQ credit plan (agreed with Levi, 28 Dec)
 95 credits left on 2026-12-28 at 10:06. Refills to 150 on 28 Jan about 00:12. Never spend so much that credits run out before then.
 
-1. Claim the free daily credits first (opens 29 Dec at 00:00 UTC; tried at 10:57 on 28 Dec, nothing added yet). Amount: **20 on 29 Dec** (07:41 UK). The balance shows these as a bonus pot with a maximum of 20, so unused ones may not build up. Compare tomorrow's claim and total.
+1. Claim the free daily credits first (opens 29 Dec at 00:00 UTC; tried at 10:57 on 28 Dec, nothing added yet). Amount: **20 on 29 Dec** (07:41 UK). The balance shows these as a bonus pot with a maximum of 20, so unused ones may not build up. **30 Dec: 20 again, and the balance showed a bonus pot of 40 of 40, so unused ones do build up** (no cap seen yet).
 2. Free every day: posting, scheduling, drafts, post status, vidiq_user_channels (YouTube followers and total views; can lag by hours, it said 0 when the video had 267).
 3. Paid, 5 credits each:
    - Instagram Reels (views, watch time): every other day, starting 29 Dec.
@@ -82,12 +84,16 @@ Log every spend: date, what, credits left.
 | 29 Dec 07:41 | claimed 20 free credits | 115 |
 | 29 Dec 07:42 | Instagram Reels check, 5 | 110 |
 | 29 Dec 08:15 | YouTube list check, 5; moving plane boarding to 12 Jan, 5 | 100 |
+| 29 Dec 18:51-18:53 | 37 spent outside the morning runs, not logged here: TikTok video list 5, two video breakdowns 20, thumbnail 12 | 63 |
+| 30 Dec 07:41 | claimed 20 free credits | 83 |
+| 30 Dec 07:42 | Instagram Reels check, 5 | 78 |
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.
 Second run at 10:57: this repo is attached and pushing works. All 14 Instagram backups are scheduled as in the table, and YouTube shows only 001 public. Scoreboard re-sent; no video made, as planned for 28 Dec. Scoreboard needs `pip install --break-system-packages cairocffi` in a fresh workspace.
 **29 Dec morning run done (07:41):** scoreboard sent, 20 credits claimed, Reels checked, all 25 Instagram posts confirmed scheduled. YouTube still showed 005 uploaded, as expected before the 08:07 swap; this run did not touch it. Only one video is out, so formats can't be compared yet.
-**30 Dec run:** claim credits, check Reels, compare 016 with 001 at a similar age (001 had 803 views about 6 h after posting and 1,334 at 30 h). When several videos have been out for a day, add a `format` column to `data/videos.csv` and a format comparison to the scoreboard.
+**30 Dec morning run done (07:41):** scoreboard sent, 20 credits claimed, Reels checked, all 24 remaining Instagram posts confirmed scheduled. 016 has much less reach than 001 (see LOG.md). No video made and no post touched.
+**31 Dec run:** claim credits, check Reels. Read x03 at about 19 h and 003 at about 14 h; compare 003 with 016 (155 at 13.6 h), same slot and age. Read 016 again at about 38 h. When several videos have been out for a day, add a `format` column to `data/videos.csv` and a format comparison to the scoreboard.
 **Next batch:** candidates with tested numbers are in IDEAS.md. Build from the winning formats once the experiments have results, about 4 to 6 Jan, and send by 7 Jan.
 
 Notes for 29 Dec, written the day before: the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.

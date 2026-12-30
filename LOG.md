@@ -35,4 +35,6 @@ All use `lib/kit.py`, sound effects only, and end with "A new simulation every d
 - **Results:** your own seat in 51% of 10,000 flights (exact answer 50%). The last seat was yours or passenger 1's every time.
 - **Assumptions:** passenger 1 sits at random; anyone whose seat is taken picks a free one at random.
 - **Test:** clear "Follow for a new simulation every day" button at the end. Compare follows per 1,000 views with 001.
-- **Views / retention / follows:** none yet
+- **Views / retention / follows (30 Dec 07:42 UK, about 13.6 h after posting):** Instagram 155 views, 59.8% watched (13.8 s), 36.4% skipped early, no likes, comments, shares or saves. YouTube per-video not checked; the whole channel only went from 311 to 320 views, though that free count can lag by hours. YouTube 0 followers; Instagram followers not checked.
+- **Lesson (30 Dec):** Far less reach than 001 (155 at 13.6 h against 1,044 at 7.5 h) with near-identical watch time (60% against 58%) and a similar skip rate (36% against 34%). Watch time alone does not predict reach. 016 got no likes, shares or saves, 001 had 7 likes by 7.5 h, so watch early reactions as a possible signal. Also differs by topic, posting time and being the account's second post, so two videos prove nothing about format.
+- **001 on 30 Dec:** Instagram still 1,334 views, no change since 29 Dec 07:42. Its reach ended after about 30 h, so judge a Reel at about 30 h.
