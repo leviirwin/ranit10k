@@ -3,6 +3,8 @@ Updated: 2026-12-31
 
 **CAUSE, found 31 Dec 09:31 UK:** the vidIQ plan allows only 1 connected Instagram account, and another of Levi's accounts now has the place. Our Instagram can only come back if he disconnects that one or uses a plan with more accounts. YouTube is not connected at all. This is his choice: never disconnect or post to the other account. The setup conversation has sent him the steps and rechecks at 12:10. YouTube uploads are paused; the next one needed is 006 three doors, due 3 Jan 18:00.
 
+**31 Dec 17:30 UK:** still disconnected. The 31 Dec 12:30 Instagram post (x06 text chat) FAILED with reconnectRequired; unknown whether Levi posted it himself. Every later Instagram post will fail the same way until the account is back. Failed posts need Levi's go for a new time.
+
 **PROBLEM, 31 Dec 07:45 UK: neither project account is connected in vidIQ any more.** The Instagram list has only another project's account and the YouTube list is empty. Levi was notified and needs to reconnect both in vidIQ (runs don't do account sign-ins). Until then: YouTube uploads can't go through, the 24 scheduled Instagram posts still show as scheduled but may fail, and private stats don't work. YouTube videos already uploaded are timed on YouTube itself (through 3 Jan 12:30). Once reconnected, check vidiq_social_account_list, then every scheduled Instagram post, and whether 31 Dec 12:30 and 18:00 went out. Any missed post needs a new slot. Remove this note when fixed. Never post to an account other than this project's two.
 
 - **Goal:** 10,000 followers on one platform before 1 Jan 2028.
