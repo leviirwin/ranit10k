@@ -38,3 +38,13 @@ All use `lib/kit.py`, sound effects only, and end with "A new simulation every d
 - **Views / retention / follows (30 Dec 07:42 UK, about 13.6 h after posting):** Instagram 155 views, 59.8% watched (13.8 s), 36.4% skipped early, no likes, comments, shares or saves. YouTube per-video not checked; the whole channel only went from 311 to 320 views, though that free count can lag by hours. YouTube 0 followers; Instagram followers not checked.
 - **Lesson (30 Dec):** Far less reach than 001 (155 at 13.6 h against 1,044 at 7.5 h) with near-identical watch time (60% against 58%) and a similar skip rate (36% against 34%). Watch time alone does not predict reach. 016 got no likes, shares or saves, 001 had 7 likes by 7.5 h, so watch early reactions as a possible signal. Also differs by topic, posting time and being the account's second post, so two videos prove nothing about format.
 - **001 on 30 Dec:** Instagram still 1,334 views, no change since 29 Dec 07:42. Its reach ended after about 30 h, so judge a Reel at about 30 h.
+
+## Reading on 31 Dec 07:50 UK (public Instagram counts, rounded; no watch time, skips, shares or saves, because the accounts were missing from vidIQ)
+| Video | Format | Slot | Age | Views | Likes |
+|---|---|---|---|---|---|
+| x03 Rock paper scissors | pick-a-side battle | 30 Dec 12:30 | 19 h | about 1,500 | 15 |
+| 003 Shared birthday | room fills + curve | 30 Dec 18:00 | 14 h | 139 | 2 |
+| 016 Lost boarding pass | seat map + tally | 29 Dec 18:00 | 38 h | 156 | 0 |
+| 001 Supermarket queue | race + tally | 28 Dec 01:22 | 78 h | about 1,300 | 9 |
+
+- **Lesson (31 Dec):** The pick-a-side battle got about 10 times the views of the two 18:00 explainers and the most likes so far. The two 18:00 posts stopped at a similar level (139 at 14 h, 155 at 13.6 h). Both higher-reach videos have things racing or fighting from the start. But format and time slot are mixed up: neither good result was at 18:00. The test is whether other 12:30 posts (x06 text chat, x08 months left) also do well; if they flop, it is the format, if they fly, it may be the slot. Follows not checked, so reach is all this shows.

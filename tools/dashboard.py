@@ -1,16 +1,16 @@
-"""Daily scoreboard. Usage: dashboard.py [data_dir] [out.png] [--sample]
+"""Daily scoreboard. Usage: dashboard.py [data_dir] [out.png] [--sample] [--note=text shown at the foot]
 daily.csv holds running totals; leave a cell empty when a number wasn't checked (never write 0 for unknown)."""
 import csv,sys,os,datetime as D
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../lib'))
 from kit import text,rr,dot,INK,DIM,OFF,BG
 import cairocffi as C
-args=[a for a in sys.argv[1:] if a!='--sample'];SAMPLE='--sample' in sys.argv
+args=[a for a in sys.argv[1:] if not a.startswith('--')];NOTE=[a[7:] for a in sys.argv[1:] if a.startswith('--note=')];SAMPLE='--sample' in sys.argv
 src=args[0] if args else 'data';out=args[1] if len(args)>1 else 'dashboard.png'
 num=lambda s:float(s) if s not in('',None) else None
 rows=[{k:(v if k=='date' else num(v)) for k,v in r.items()} for r in csv.DictReader(open(f'{src}/daily.csv'))]
 vids=list(csv.DictReader(open(f'{src}/videos.csv')))
 for r in rows:r['d']=D.date.fromisoformat(r['date'])
-W,H=1080,1720;GOAL=10000;END=D.date(2027,12,31);CARD=(.086,.10,.155)
+W,H=1080,1790;GOAL=10000;END=D.date(2027,12,31);CARD=(.086,.10,.155)
 YT=(.851,.349,.149);IG=(.224,.529,.898);S=[('yt','YouTube',YT),('ig','Instagram',IG)]
 GOOD=(.25,.85,.58);WARN=(1,.78,.16);BAD=(1,.36,.35)
 s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);c.set_source_rgb(*BG);c.paint()
@@ -74,14 +74,14 @@ for i,d in enumerate(days):
     if i%3==1:text(c,'today' if d==today else f'{d.day} {d:%b}',1343,26,DIM,False,x=x+22)
 if not v:text(c,'Starts with tomorrow\'s reading',1230,32,DIM,False)
 # videos
-card(1390,290,'Latest videos, total views');key(1446);L=vids[-4:][::-1];m=max([num(q[k+'_views']) or 0 for q in L for k,_,_ in S]+[1])
+card(1390,360,'Total views by format');key(1446);L=vids[-4:][::-1];m=max([num(q[k+'_views']) or 0 for q in L for k,_,_ in S]+[1])
 for i,q in enumerate(L):
-    y=1476+i*48;text(c,q['video'],y+26,28,x=76,al='l',bold=False,fit=290)
+    y=1480+i*64;text(c,q['video'],y+18,26,x=76,al='l',bold=False,fit=290);text(c,q.get('format') or '',y+43,22,DIM,False,x=76,al='l',fit=290)
     for j,(k,_,col) in enumerate(S):
         w=num(q[k+'_views']);b=0 if w is None else 520*w/m;rr(c,390,y+j*21,b,18,4,col);text(c,fmt(w),y+j*21+17,21,DIM,False,x=398+b,al='l')
 if SAMPLE:
     c.save();c.translate(540,860);c.rotate(-.5);text(c,'SAMPLE DATA',0,130,INK,x=0,a=.2);c.restore()
 stale=[f'{n} views last checked {last(k+"_views_total")[0].day} {last(k+"_views_total")[0]:%b}' for k,n,_ in S if last(k+'_views_total')[0] not in (None,today)]
-foot=' · '.join(stale+(['days between checks are averaged'] if gap else [])) or 'Followers are what count. Views show what to make more of.'
-text(c,foot,1706,24,DIM,False,fit=1000)
+foot=' · '.join(stale+NOTE+(['days between checks are averaged'] if gap else [])) or 'Followers are what count. Views show what to make more of.'
+text(c,foot,1774,24,DIM,False,fit=1000)
 s.write_to_png(out);print(v and 'ok','verdict:',sub)

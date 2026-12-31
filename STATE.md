@@ -1,9 +1,11 @@
 # State (read first, update last)
-Updated: 2026-12-30
+Updated: 2026-12-31
+
+**PROBLEM, 31 Dec 07:45 UK: neither project account is connected in vidIQ any more.** The Instagram list has only another project's account and the YouTube list is empty. Levi was notified and needs to reconnect both in vidIQ (runs don't do account sign-ins). Until then: YouTube uploads can't go through, the 24 scheduled Instagram posts still show as scheduled but may fail, and private stats don't work. YouTube videos already uploaded are timed on YouTube itself (through 3 Jan 12:30). Once reconnected, check vidiq_social_account_list, then every scheduled Instagram post, and whether 31 Dec 12:30 and 18:00 went out. Any missed post needs a new slot. Remove this note when fixed. Never post to an account other than this project's two.
 
 - **Goal:** 10,000 followers on one platform before 1 Jan 2028.
-- **YouTube:** @ranit10k-sim. Linked in vidIQ and able to publish (checked 2026-12-28).
-- **Instagram:** @ranit10k_sim. Linked in vidIQ and able to publish (checked 2026-12-28).
+- **YouTube:** @ranit10k-sim. NOT connected on 31 Dec (see problem above). Was linked in vidIQ and able to publish (checked 2026-12-28).
+- **Instagram:** @ranit10k_sim. NOT connected on 31 Dec (see problem above). Was linked in vidIQ and able to publish (checked 2026-12-28).
 - **Brand:** `brand/profile-picture.png`. Dark navy, yellow for "you", Poppins Bold.
 
 ## Posted
@@ -11,7 +13,11 @@ Updated: 2026-12-30
 
 - 016 Lost boarding pass, 2026-12-29 18:06 UK on Instagram: https://www.instagram.com/reel/Dhirm0XKHw-/. YouTube: https://www.youtube.com/watch?v=aXOrUVVhJHQ (set for 18:00; the channel now counts 2 videos). Never post it again.
 
+- x03 RPS battle, 2026-12-30 12:30 UK. Instagram: https://www.instagram.com/reel/DhkqCWiIxrx/. YouTube: https://www.youtube.com/watch?v=TNyx6K9NIXE (set for 12:30; not confirmed public). Never post it again.
+- 003 Shared birthday, 2026-12-30 18:00 UK. Instagram: https://www.instagram.com/reel/DhlPzR-C_bw/. YouTube: https://www.youtube.com/watch?v=ExU4Jjw9kco (set for 18:00; not confirmed public). Never post it again.
+
 ## Waiting on Levi
+- **Reconnect both accounts in vidIQ (asked 31 Dec).**
 - Nothing. He typed go for the ten experiments on 2026-12-29 at 03:13.
 - Nothing. He typed go for 016 Lost boarding pass on 2026-12-28 at 11:25, for 29 Dec 18:00, with 005 moving to 12 Jan 18:00.
 - He typed go for backups 006 to 015 on 2026-12-28 at 01:47, including moving unused ones to later days.
@@ -87,6 +93,10 @@ Log every spend: date, what, credits left.
 | 29 Dec 18:51-18:53 | 37 spent outside the morning runs, not logged here: TikTok video list 5, two video breakdowns 20, thumbnail 12 | 63 |
 | 30 Dec 07:41 | claimed 20 free credits | 83 |
 | 30 Dec 07:42 | Instagram Reels check, 5 | 78 |
+| 31 Dec 07:42 | daily claim had already been taken, nothing added. Balance now 1,603: the plan's monthly allowance is 2,000, refilling 30 Jan 20:00 UTC, and the account's credits are shared with other work | 1,603 |
+| 31 Dec 07:50 | public Instagram Reels check (vidiq_ig_profile_reels), 5; the usual private check failed because the account isn't connected | 1,598 |
+
+**31 Dec:** the balance and refill date above replace the 150 a month and 28 Jan figures. The agreed check frequency and the limit of 20 a run stay until Levi agrees a change.
 
 ## Next step
 28 Dec morning run done: scoreboard sent, plan for the first daily video in IDEAS.md. That run could not push, because scheduled runs had no access to this repo.
@@ -94,7 +104,9 @@ Second run at 10:57: this repo is attached and pushing works. All 14 Instagram b
 **29 Dec morning run done (07:41):** scoreboard sent, 20 credits claimed, Reels checked, all 25 Instagram posts confirmed scheduled. YouTube still showed 005 uploaded, as expected before the 08:07 swap; this run did not touch it. Only one video is out, so formats can't be compared yet.
 **30 Dec morning run done (07:41):** scoreboard sent, 20 credits claimed, Reels checked, all 24 remaining Instagram posts confirmed scheduled. 016 has much less reach than 001 (see LOG.md). No video made and no post touched.
 **31 Dec run:** claim credits, check Reels. Read x03 at about 19 h and 003 at about 14 h; compare 003 with 016 (155 at 13.6 h), same slot and age. Read 016 again at about 38 h. When several videos have been out for a day, add a `format` column to `data/videos.csv` and a format comparison to the scoreboard.
-**Next batch:** candidates with tested numbers are in IDEAS.md. Build from the winning formats once the experiments have results, about 4 to 6 Jan, and send by 7 Jan.
+**31 Dec morning run done (07:41):** Levi notified about the missing accounts, scoreboard sent, no video made and no post touched. x03 battle leads by about 10 times (see LOG.md). `data/videos.csv` now has a `format` column and the scoreboard shows it. When Instagram numbers come from the public check, run the dashboard with `--note="Instagram: public counts, rounded"`.
+**1 Jan run:** check whether the accounts are back and whether both 31 Dec posts went out. Read x03 at about 43 h, x06 at about 19 h and 002 at about 14 h: x06 against x03 is the first same-slot format comparison.
+**Next batch:** build order is at the end of IDEAS.md; candidates with tested numbers are in IDEAS.md. Build from the winning formats once the experiments have results, about 4 to 6 Jan, and send by 7 Jan.
 
 Notes for 29 Dec, written the day before: the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.
 - 016 is approved, so there is nothing to approve for 29 Dec. The setup conversation swaps YouTube at 08:07 on 29 Dec. Don't touch 005 or 016.
