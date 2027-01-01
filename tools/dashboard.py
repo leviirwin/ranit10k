@@ -1,10 +1,10 @@
-"""Daily scoreboard. Usage: dashboard.py [data_dir] [out.png] [--sample] [--note=text shown at the foot]
+"""Daily scoreboard. Usage: dashboard.py [data_dir] [out.png] [--sample] [--note=text shown at the foot] [--alert=headline|detail, replaces the verdict when posting is blocked]
 daily.csv holds running totals; leave a cell empty when a number wasn't checked (never write 0 for unknown)."""
 import csv,sys,os,datetime as D
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../lib'))
 from kit import text,rr,dot,INK,DIM,OFF,BG
 import cairocffi as C
-args=[a for a in sys.argv[1:] if not a.startswith('--')];NOTE=[a[7:] for a in sys.argv[1:] if a.startswith('--note=')];SAMPLE='--sample' in sys.argv
+args=[a for a in sys.argv[1:] if not a.startswith('--')];NOTE=[a[7:] for a in sys.argv[1:] if a.startswith('--note=')];ALERT=[a[8:] for a in sys.argv[1:] if a.startswith('--alert=')];SAMPLE='--sample' in sys.argv
 src=args[0] if args else 'data';out=args[1] if len(args)>1 else 'dashboard.png'
 num=lambda s:float(s) if s not in('',None) else None
 rows=[{k:(v if k=='date' else num(v)) for k,v in r.items()} for r in csv.DictReader(open(f'{src}/daily.csv'))]
@@ -38,6 +38,7 @@ else:
     else:
         col,v=(GOOD,'On track') if proj>=GOAL else (WARN,'Growing, but behind pace') if rate>0 else (BAD,'Not growing')
         sub=f'At this week\'s rate: about {fmt(max(0,proj))} on {lead[1]} by 2028'
+if ALERT:col=BAD;v,_,sub=ALERT[0].partition('|')
 rr(c,40,128,1000,130,28,CARD);dot(c,96,193,22,col);text(c,v,190,48,x=144,al='l',fit=860);text(c,sub,234,30,DIM,False,x=144,al='l',fit=860)
 # followers
 for i,(k,n,col) in enumerate(S):

@@ -1,9 +1,11 @@
 # State (read first, update last)
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 **CAUSE, found 31 Dec 09:31 UK:** the vidIQ plan allows only 1 connected Instagram account, and another of Levi's accounts now has the place. Our Instagram can only come back if he disconnects that one or uses a plan with more accounts. YouTube is not connected at all. This is his choice: never disconnect or post to the other account. The setup conversation has sent him the steps and rechecks at 12:10. YouTube uploads are paused; the next one needed is 006 three doors, due 3 Jan 18:00.
 
 **31 Dec 17:30 UK:** still disconnected. The 31 Dec 12:30 Instagram post (x06 text chat) FAILED with reconnectRequired; unknown whether Levi posted it himself. Every later Instagram post will fail the same way until the account is back. Failed posts need Levi's go for a new time.
+
+**1 Jan 07:45 UK:** still disconnected, both platforms. The 31 Dec 18:00 Instagram post (002 sticker album) also FAILED with reconnectRequired. Two Instagram posts now need new slots once Levi reconnects and gives his go: x06 (b43e3454) and 002 (eb1b78a5). Neither appears on the public Instagram profile, so neither was posted by hand. Today's 12:30 (x08) and 18:00 (004) will fail too unless he reconnects first. Levi notified again.
 
 **PROBLEM, 31 Dec 07:45 UK: neither project account is connected in vidIQ any more.** The Instagram list has only another project's account and the YouTube list is empty. Levi was notified and needs to reconnect both in vidIQ (runs don't do account sign-ins). Until then: YouTube uploads can't go through, the 24 scheduled Instagram posts still show as scheduled but may fail, and private stats don't work. YouTube videos already uploaded are timed on YouTube itself (through 3 Jan 12:30). Once reconnected, check vidiq_social_account_list, then every scheduled Instagram post, and whether 31 Dec 12:30 and 18:00 went out. Any missed post needs a new slot. Remove this note when fixed. Never post to an account other than this project's two.
 
@@ -99,6 +101,9 @@ Log every spend: date, what, credits left.
 | 30 Dec 07:42 | Instagram Reels check, 5 | 78 |
 | 31 Dec 07:42 | daily claim had already been taken, nothing added. Balance now 1,603: the plan's monthly allowance is 2,000, refilling 30 Jan 20:00 UTC, and the account's credits are shared with other work | 1,603 |
 | 31 Dec 07:50 | public Instagram Reels check (vidiq_ig_profile_reels), 5; the usual private check failed because the account isn't connected | 1,598 |
+| 31 Dec 12:38-19:11 | 29 spent outside the morning runs, per the vidIQ usage list | |
+| 1 Jan 07:41 | claimed 50 free credits (the amount has risen from 20) | 1,619 |
+| 1 Jan 07:41 | public Instagram Reels check, 5 | 1,614 |
 
 **31 Dec:** the balance and refill date above replace the 150 a month and 28 Jan figures. The agreed check frequency and the limit of 20 a run stay until Levi agrees a change.
 
@@ -110,6 +115,9 @@ Second run at 10:57: this repo is attached and pushing works. All 14 Instagram b
 **31 Dec run:** claim credits, check Reels. Read x03 at about 19 h and 003 at about 14 h; compare 003 with 016 (155 at 13.6 h), same slot and age. Read 016 again at about 38 h. When several videos have been out for a day, add a `format` column to `data/videos.csv` and a format comparison to the scoreboard.
 **31 Dec morning run done (07:41):** Levi notified about the missing accounts, scoreboard sent, no video made and no post touched. x03 battle leads by about 10 times (see LOG.md). `data/videos.csv` now has a `format` column and the scoreboard shows it. When Instagram numbers come from the public check, run the dashboard with `--note="Instagram: public counts, rounded"`.
 **1 Jan run:** check whether the accounts are back and whether both 31 Dec posts went out. Read x03 at about 43 h, x06 at about 19 h and 002 at about 14 h: x06 against x03 is the first same-slot format comparison.
+**1 Jan morning run done (07:41):** scoreboard sent with a red "posting is blocked" headline (`--alert="headline|detail"` in tools/dashboard.py, use it while posting is blocked), 50 credits claimed, Reels checked, no video made, no post touched. x06 against x03 could not be compared because x06 never went out. Fetching public YouTube pages was refused for want of permission, so YouTube is unchecked since 30 Dec.
+**2 Jan run:** check whether the accounts are back and whether x08 and 004 went out on Instagram on 1 Jan. If they did, read x08 at about 19 h and 004 at about 14 h; otherwise list them as failed.
+**If posting is still blocked on 4 Jan:** there will be no new format results, so build the provisional order in IDEAS.md anyway to meet the 7 Jan deadline, and tell Levi it rests on four videos.
 **Next batch:** build order is at the end of IDEAS.md; candidates with tested numbers are in IDEAS.md. Build from the winning formats once the experiments have results, about 4 to 6 Jan, and send by 7 Jan.
 
 Notes for 29 Dec, written the day before: the daily video is ALREADY MADE: 016 Lost boarding pass, vidIQ draft c79f49d3-cb77-4402-962c-4105769155fa, sent to Levi in the setup conversation on 28 Dec at about 11:10. Do not make another video for 29 Dec. That conversation handles its approval, the swap with 005 and both uploads.

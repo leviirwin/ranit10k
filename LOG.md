@@ -48,3 +48,8 @@ All use `lib/kit.py`, sound effects only, and end with "A new simulation every d
 | 001 Supermarket queue | race + tally | 28 Dec 01:22 | 78 h | about 1,300 | 9 |
 
 - **Lesson (31 Dec):** The pick-a-side battle got about 10 times the views of the two 18:00 explainers and the most likes so far. The two 18:00 posts stopped at a similar level (139 at 14 h, 155 at 13.6 h). Both higher-reach videos have things racing or fighting from the start. But format and time slot are mixed up: neither good result was at 18:00. The test is whether other 12:30 posts (x06 text chat, x08 months left) also do well; if they flop, it is the format, if they fly, it may be the slot. Follows not checked, so reach is all this shows.
+
+## Reading on 1 Jan 07:45 UK (public Instagram counts, rounded)
+x03 battle about 1,500 views and 15 likes at 43 h; 003 birthday 139 and 2 at 38 h; 016 boarding pass 156 and 0 at 62 h; 001 queue about 1,300 and 9. No visible change since 31 Dec 07:50. x06 and 002 failed on Instagram on 31 Dec and have no results. YouTube and followers not checked.
+
+- **Lesson (1 Jan):** Reels stop early. 003 had the same 139 views at 38 h as at 14 h, and x03 showed no visible growth after 19 h (its count is rounded, so up to about 100 views could be hidden). 001 kept growing until about 30 h, so judging at about 30 h is still safe, but the next morning's reading already gives a useful first view. Format and time slot are still mixed up, because the 12:30 text chat that would have separated them never posted.
