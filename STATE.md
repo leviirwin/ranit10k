@@ -1,6 +1,8 @@
 # State (read first, update last)
 Updated: 2027-01-01
 
+**PAUSED by Levi, 1 Jan 2027 22:12 UK.** He stopped the 07:41 morning run and the 09:30 account check and uploads. Don't make, upload or schedule anything until he asks. Posts already set up were not cancelled: YouTube x04 and 008 (2 Jan), x01 (3 Jan), 005 (12 Jan); Instagram posts to 12 Jan stay scheduled but fail while the account is disconnected from vidIQ.
+
 **CAUSE, found 31 Dec 09:31 UK:** the vidIQ plan allows only 1 connected Instagram account, and another of Levi's accounts now has the place. Our Instagram can only come back if he disconnects that one or uses a plan with more accounts. YouTube is not connected at all. This is his choice: never disconnect or post to the other account. The setup conversation has sent him the steps and rechecks at 12:10. YouTube uploads are paused; the next one needed is 006 three doors, due 3 Jan 18:00.
 
 **31 Dec 17:30 UK:** still disconnected. The 31 Dec 12:30 Instagram post (x06 text chat) FAILED with reconnectRequired; unknown whether Levi posted it himself. Every later Instagram post will fail the same way until the account is back. Failed posts need Levi's go for a new time.
